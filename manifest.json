@@ -1,0 +1,1 @@
+{"id": "offline-music-player", "name": "🎵 Offline Music Player", "version": "1.0.0", "manifestVersion": 1, "minSupVersion": "17.0.0", "description": "Play offline music files (MP3, MP4, WAV) while working", "author": "Community", "permissions": [], "hooks": [], "iFrame": true, "sidePanel": true, "icon": "icon.svg"}
